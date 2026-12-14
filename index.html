@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="OVO Replay: Xiaoya Deng's four-season photo diary paired with eight favorite songs.">
+    <title>OVO Replay — A year on vinyl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/replay.js" defer></script>
+</head>
+<body data-season="spring">
+    <a class="skip" href="#deck">Skip to the turntable</a>
+    <header class="mast wrap">
+        <a class="mark" href="#top"><span aria-hidden="true"></span> OVO / REPLAY</a>
+        <a href="https://music.apple.com/cn/playlist/ovo-10/pl.u-BNA6Ya6s1p4r9yW" target="_blank" rel="noopener noreferrer">Full playlist <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="wrap" id="top">
+        <section class="intro" aria-labelledby="site-title">
+            <div>
+                <p class="eyebrow">Xiaoya Deng · A photo diary</p>
+                <h1 id="site-title">A year <i>on vinyl.</i></h1>
+            </div>
+            <p class="intro-copy">Four seasons, eight photographs, and the songs I’d play over them. Pick a season, then flip from Side A to Side B.</p>
+        </section>
+        <section id="deck" class="deck" aria-label="Seasonal listening room">
+            <nav class="season-nav" aria-label="Choose a season">
+                <a data-season-link="spring" href="#spring-a"><span>01</span> Spring</a>
+                <a data-season-link="summer" href="#summer-a"><span>02</span> Summer</a>
+                <a data-season-link="autumn" href="#autumn-a"><span>03</span> Autumn</a>
+                <a data-season-link="winter" href="#winter-a"><span>04</span> Winter</a>
+            </nav>
+            <noscript><p>Enable JavaScript to flip the record, or browse the <a href="https://music.apple.com/cn/playlist/ovo-10/pl.u-BNA6Ya6s1p4r9yW">original playlist</a>.</p></noscript>
+            <div class="player">
+                <figure class="photo">
+                    <img id="photo" src="images/spring-street.webp" alt="Sunlight filtering through green branches over a city sidewalk">
+                    <figcaption id="caption">The long way home</figcaption>
+                </figure>
+                <div class="console">
+                    <div class="console-top">
+                        <p class="eyebrow" id="chapter">Spring / 01 of 04</p>
+                        <span class="rpm">33⅓ <abbr title="revolutions per minute">RPM</abbr></span>
+                    </div>
+                    <div class="turntable">
+                        <div class="record" aria-hidden="true"><span id="record-label">A</span></div>
+                        <a id="cover-link" class="sleeve" href="https://music.apple.com/cn/album/walk-you-home/1271389303?i=1271389440" target="_blank" rel="noopener noreferrer" aria-label="Listen to Walk You Home on Apple Music">
+                            <img id="cover" src="images/cover-1.jpg" width="480" height="480" alt="We Young album cover">
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <div class="side-nav" aria-label="Choose a record side">
+                        <a id="side-a" href="#spring-a">Side A</a>
+                        <a id="side-b" href="#spring-b">Side B</a>
+                    </div>
+                    <div class="track" aria-live="polite" aria-atomic="true">
+                        <p class="eyebrow" id="artist">NCT DREAM</p>
+                        <h2 id="song">Walk You Home</h2>
+                        <a id="listen" href="https://music.apple.com/cn/album/walk-you-home/1271389303?i=1271389440" target="_blank" rel="noopener noreferrer">Listen on Apple Music <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="preview" id="preview-controls" hidden>
+                        <button id="preview-toggle" type="button" aria-expanded="false" aria-controls="preview-player">Preview track</button>
+                        <div id="preview-player" class="preview-player" hidden>
+                            <p>Press play in the Apple Music player.</p>
+                            <div id="preview-frame"></div>
+                        </div>
+                    </div>
+                    <div class="liner">
+                        <a class="eyebrow" id="lyric-source" href="https://music.bugs.co.kr/track/30753028" target="_blank" rel="noopener noreferrer">Lyric excerpt</a>
+                        <blockquote><p id="lyric" lang="ko">하늘거리던 두 개의 그림자</p></blockquote>
+                        <p id="translation">Two shadows swaying.</p>
+                        <p class="translation-zh" id="translation-zh" lang="zh-Hans">两道轻轻摇晃的影子。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <p>Photos by Xiaoya Deng · Album artwork from Apple Music</p>
+            <p>Made for NYU Web Design</p>
+        </footer>
+    </main>
+</body>
+</html>
