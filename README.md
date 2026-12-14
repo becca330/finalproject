@@ -29,4 +29,4 @@ The track list draws on the [ovo-10 Apple Music playlist](https://music.apple.co
 
 ## Publishing
 
-The intended i6 folder is `ovo_replay`. Review the photos for public sharing first, then upload the uncompressed folder to `/web/xd2265/` through FileZilla. After upload, verify the public page and submit the working i6 link alongside the ZIP. GitHub is optional.
+The intended i6 folder is `finalproject`. Review the photos for public sharing first, then upload the uncompressed folder to `/web/xd2265/` through FileZilla. After upload, verify the public page and submit the working i6 link alongside the ZIP. GitHub is optional.
